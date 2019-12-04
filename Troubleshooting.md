@@ -87,3 +87,6 @@ This generally occurs because amqp is not actually running. I resolved this by i
 
 #### `Internal Server Error 500`
 If this occurs after completing steps 11 & 12 of 'Installing WM Core', you may have an incorrect version of Django. I used Django 1.8.9 for my install and it seem to be working well. You can do `sudo pip uninstall Django` to remove the existing Django and then `sudo pip install Django==1.8.9` to use the older version.
+
+#### `An error occurred while installing mysqlclient`
+This is because `libmysqlclient-dev` is not installed on your system. Do `sudo apt install libmysqlclient-dev` to install it and try again.
